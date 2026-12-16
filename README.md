@@ -4,7 +4,7 @@ Repository pubblico per distribuire installatori e altri pacchetti e fornire agg
 
 ## Scaricare e aggiornare
 
-Apri la sezione **Releases**, cerca la release dell’applicazione che ti interessa e scarica il pacchetto adatto alla tua versione e architettura di Windows. Le note di rilascio descrivono le modifiche della versione. [Vai alle release](https://github.com/elphio-gh/windows-releases/releases)
+Apri la sezione **Releases**, cerca la release dell’applicazione che ti interessa e scarica il pacchetto adatto alla tua versione e architettura di Windows. Le note di rilascio descrivono le modifiche della versione. [Vai alle release](https://github.com/elphio-gh/elphio-windows-releases/releases)
 
 Se l’applicazione supporta il controllo degli aggiornamenti, puoi cercare nuove versioni anche dal suo menu.
 
